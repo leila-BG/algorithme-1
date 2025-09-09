@@ -1,0 +1,22 @@
+ALGORITHM algorithm_name
+VAR
+   nbr_caract:=0;
+   long_ph:=0;
+   nbr_mot:=0;
+   nbr_voy:=0;
+   ph: STRING ;
+
+BEGIN
+    FOR i=0 FROM 0 TO length(ph) STEP step  DO
+        if ph(i)<>" " then
+            nbr_caract:= nbr_caract + 1;
+        END    
+        if ph(i)==" " then
+            nbr_mot:= nbr_mot +1;
+        END
+        if ph(i) in [A, E, I, O, U,Y]ou [a,e,i,o,u,y] then
+           nbr_voy:=nbr_voy +1 ;
+        END
+    END_FOR
+long_ph:=length(ph);
+END
